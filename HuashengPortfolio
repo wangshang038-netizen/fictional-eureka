@@ -1,0 +1,65 @@
+index.html
+dashboard.html
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+</head>
+<body>
+
+<h1>华盛国际交易中心</h1>
+
+<input type="text" id="user" placeholder="Username">
+<br><br>
+
+<input type="password" id="pass" placeholder="Password">
+<br><br>
+
+<button onclick="login()">Login</button>
+
+<script>
+function login() {
+
+let user = document.getElementById("user").value;
+let pass = document.getElementById("pass").value;
+
+if(user=="Dad" && pass=="123456"){
+    window.location.href="dashboard.html";
+}else{
+    alert("Wrong username or password");
+}
+
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+</head>
+<body>
+
+<h1>Welcome Dad!</h1>
+
+<h2>Portfolio Project</h2>
+
+<p>Available Balance:</p>
+
+<h1>¥18,000,000</h1>
+
+<p>Portfolio Value:</p>
+
+<h1>¥42,500,000</h1>
+
+<p>Total Assets:</p>
+
+<h1>¥60,500,000</h1>
+
+</body>
+</html>
+Username: wang li shang
+Password: 768807
